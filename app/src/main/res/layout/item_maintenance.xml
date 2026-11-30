@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/bg_card"
+    android:orientation="vertical"
+    android:padding="18dp">
+
+    <!-- Type and cost -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvMaintenanceType"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Oil Change"
+            android:textColor="#252A24"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvMaintenanceCost"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="180.000 TND"
+            android:textColor="#697A4B"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Date -->
+    <TextView
+        android:id="@+id/tvMaintenanceDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="2026-11-30"
+        android:textColor="#777D70"
+        android:textSize="13sp" />
+
+    <!-- Mileage -->
+    <TextView
+        android:id="@+id/tvMaintenanceMileage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Mileage: 85,400 km"
+        android:textColor="#555D50"
+        android:textSize="13sp" />
+
+    <!-- Notes -->
+    <TextView
+        android:id="@+id/tvMaintenanceNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Engine oil and filter changed"
+        android:textColor="#777D70"
+        android:textSize="13sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="14dp"
+        android:background="#E5E6DD" />
+
+    <!-- Actions -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="end"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnEditMaintenance"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:backgroundTint="#E1E3D9"
+            android:minWidth="80dp"
+            android:text="Edit"
+            android:textColor="#343A32"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnDeleteMaintenance"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_marginStart="8dp"
+            android:backgroundTint="#F0E4DF"
+            android:minWidth="80dp"
+            android:text="Delete"
+            android:textColor="#9B493B"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+</LinearLayout>
